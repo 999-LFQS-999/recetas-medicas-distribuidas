@@ -1,0 +1,31 @@
+# PHP / Laravel
+vendor/
+.env
+.env.local
+storage/*.key
+database/*.sqlite
+database/*.sqlite3
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Java / Maven / NetBeans
+target/
+*.class
+*.jar
+*.war
+nbactions.xml
+
+# C# / .NET / Visual Studio
+bin/
+obj/
+packages/
+.vs/
+*.user
+*.suo
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
