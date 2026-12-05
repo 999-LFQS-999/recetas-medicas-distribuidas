@@ -19,14 +19,14 @@
 ## 🏛️ Arquitectura de 4 Protocolos y 4 Lenguajes
 
 ```mermaid
-graph TD
-    subgraph Clientes ["APLICACIONES CLIENTE"]
+flowchart TD
+    subgraph Clientes["APLICACIONES CLIENTE"]
         M["ModuloMedico (C# WinForms)"]
         F["ModuloFarmacia (C# WinForms)"]
         W["cliente.html (Portal Web Paciente XSS-Safe)"]
     end
 
-    subgraph Servicios ["SERVICIOS DISTRIBUIDOS POR PROTOCOLO"]
+    subgraph Servicios["SERVICIOS DISTRIBUIDOS POR PROTOCOLO"]
         S1["ServicioSEGIP (:56117) C# SOAP ASMX"]
         S2["central-rest (:8000) Laravel 12 REST"]
         S3["central-graphql (:4000) Node.js GraphQL"]
