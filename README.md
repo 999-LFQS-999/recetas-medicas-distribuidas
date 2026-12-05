@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:14B8A6&height=200&section=header&text=Recetas%20Médicas%20Distribuidas&fontSize=40&fontColor=F8FAFC&desc=4%20Protocolos%20%28REST%2C%20GraphQL%2C%20Sockets%20TCP%2C%20SOAP%29%20%C2%B7%204%20Lenguajes&descSize=16&descColor=CCFBF1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:14B8A6&height=200&section=header&text=Recetas%20M%C3%A9dicas%20Distribuidas&fontSize=40&fontColor=F8FAFC&desc=4%20Protocolos%20%28REST%2C%20GraphQL%2C%20Sockets%20TCP%2C%20SOAP%29%20%C2%B7%204%20Lenguajes&descSize=16&descColor=CCFBF1" width="100%" />
 
 # 🏥 Sistema Distribuido de Recetas Médicas en Línea
 
-[![Laravel](https://img.shields.io/badge/REST-Laravel%2012%20(PHP)-FF2D20?logo=laravel&logoColor=white&style=for-the-badge)](central-rest/) [![GraphQL](https://img.shields.io/badge/GraphQL-Node.js%20%2B%20Express-E10098?logo=graphql&logoColor=white&style=for-the-badge)](central-graphql/) [![Java](https://img.shields.io/badge/TCP%20Sockets-Java%2017%20Maven-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge)](ServidorSocketsRecetas/) [![CSharp](https://img.shields.io/badge/SOAP%20%26%20Desktop-C%23%20WinForms%20%2B%20ASMX-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)](ServicioSEGIP/) [![MySQL](https://img.shields.io/badge/Database-MySQL%20(db__recetas)-4479A1?logo=mysql&logoColor=white&style=for-the-badge)](db_recetas.sql)
+[![Laravel](https://img.shields.io/badge/REST-Laravel%2012%20%28PHP%29-FF2D20?logo=laravel&logoColor=white&style=for-the-badge)](central-rest/) [![GraphQL](https://img.shields.io/badge/GraphQL-Node.js%20%2B%20Express-E10098?logo=graphql&logoColor=white&style=for-the-badge)](central-graphql/) [![Java](https://img.shields.io/badge/TCP%20Sockets-Java%2017%20Maven-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge)](ServidorSocketsRecetas/) [![CSharp](https://img.shields.io/badge/SOAP%20%26%20Desktop-C%23%20WinForms%20%2B%20ASMX-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)](ServicioSEGIP/) [![MySQL](https://img.shields.io/badge/Database-MySQL%20%28db__recetas%29-4479A1?logo=mysql&logoColor=white&style=for-the-badge)](db_recetas.sql)
 
 </div>
 
